@@ -39,10 +39,8 @@ main{
                 font-size: 1.3rem;
                 border: none;
                 cursor: pointer;
-                transition: all ease 0.6s;
-                &:hover{
-                    scale: 0.8;
-                }
+                transition: all ease 0.1s;
+                
             }
             .btn2{
                 padding: 1.5rem 1.3rem;
@@ -51,10 +49,7 @@ main{
                 font-size: 1.3rem;
                 border: none;
                 cursor: pointer;
-                transition: all ease 0.6s;
-                &:hover{
-                    scale: 0.8;
-                }
+                transition: all ease 0.1s;
             }
         }
 
